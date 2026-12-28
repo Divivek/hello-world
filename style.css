@@ -1,0 +1,97 @@
+:root {
+  --bg: #ffd84d;
+  --ink: #1d1a2b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  overflow-x: hidden;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: ui-rounded, "Segoe UI", system-ui, sans-serif;
+  text-align: center;
+  transition: background 0.4s;
+}
+
+main {
+  width: 100%;
+  max-width: 900px;
+}
+
+#wave {
+  border: 0;
+  background: none;
+  padding: 8px;
+  border-radius: 24px;
+  font-size: clamp(88px, 20vw, 150px);
+  line-height: 1.1;
+  cursor: pointer;
+}
+
+#wave.waving {
+  animation: wave 0.7s;
+}
+
+:focus-visible {
+  outline: 4px solid var(--ink);
+  outline-offset: 4px;
+}
+
+h1 {
+  margin: 12px 0 4px;
+  font-size: clamp(36px, 8vw, 80px);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+#language {
+  margin: 0 0 36px;
+  font-size: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+input {
+  width: min(100%, 300px);
+  padding: 12px 16px;
+  border: 3px solid var(--ink);
+  border-radius: 14px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 18px;
+  text-align: center;
+}
+
+.hint {
+  margin: 20px 0 0;
+}
+
+.confetti {
+  position: fixed;
+  pointer-events: none;
+  font-size: 28px;
+}
+
+@keyframes wave {
+  25% { transform: rotate(22deg); }
+  50% { transform: rotate(-16deg); }
+  75% { transform: rotate(14deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body { transition: none; }
+  #wave.waving { animation: none; }
+}
