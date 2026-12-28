@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hello, World!</title>
+  <meta name="description" content="Say hello to the world, one language at a time.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👋</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <button id="wave" type="button" aria-label="Wave and say hello in another language">👋</button>
+    <h1 id="greeting" aria-live="polite">Hello, World!</h1>
+    <p id="language">English</p>
+
+    <label for="name">Who are we greeting?</label>
+    <input id="name" type="text" maxlength="24" placeholder="World" autocomplete="off">
+
+    <p class="hint">Tap the hand for another language.</p>
+    <p id="count" class="hint"></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
